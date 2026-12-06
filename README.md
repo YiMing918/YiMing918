@@ -1,0 +1,23 @@
+# 你好，我是 YiMing918
+
+个人开发者，喜欢把日常用的小工具做成能长期自己转下去的系统：自动更新、自动探活、自动修复，不靠人天天盯着。下面这些项目全部开源，也全部跑在 Cloudflare 的免费额度里。
+
+## 我的项目
+
+- **[ym-blog](https://github.com/YiMing918/ym-blog)** — 个人博客系统：文章、说说、评论、后台管理，带自动探活与备份。（演示地址待补）
+- **[ym-cf-panel](https://github.com/YiMing918/ym-cf-panel)** — Cloudflare 多账号面板：名下各账号的站点、用量、到期情况一处看清。（演示地址待补）
+- **[ym-cfip](https://github.com/YiMing918/ym-cfip)** — Cloudflare 优选 IP：自动聚合、测速、按实测地区生成订阅链接。（演示地址待补）
+- **[ym-dash](https://github.com/YiMing918/ym-dash)** — 站点总览看板：所有站点每 30 分钟自动探活，状态一屏看清。（演示地址待补）
+- **[ym-ip](https://github.com/YiMing918/ym-ip)** — IP 体检站：查 IP 的纯净度、风险和泄露情况。（演示地址待补）
+- **[ym-mail](https://github.com/YiMing918/ym-mail)** — 免费域名邮箱：收发、别名、邀请码，全建在 Cloudflare 上。（演示地址待补）
+- **[ym-nav](https://github.com/YiMing918/ym-nav)** — 个人导航站：收藏分类管理，带私密分类和链接测活。（演示地址待补）
+- **[ym-pan](https://github.com/YiMing918/ym-pan)** — 网盘解析站：多家网盘的分享链接解析出直链，凭证只存自己的保险箱。（演示地址待补）
+- **[ym-radar](https://github.com/YiMing918/ym-radar)** — 免费资源雷达：13 个栏目，每日自动采集、验活、清理过期内容。（演示地址待补）
+- **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示地址待补）
+- **[ym-tvbox](https://github.com/YiMing918/ym-tvbox)** — TVBox 配置管线：每日自动合并、验活、分类，产出可直接导入的配置。（演示地址待补）
+- **[via-home](https://github.com/YiMing918/via-home)** — Via 浏览器美化套装：主页主题与用户脚本多套可选，书签全部可自编。（演示地址待补）
+- **[proxy-app-rules](https://github.com/YiMing918/proxy-app-rules)** — 代理客户端分流规则集：覆盖 7 个家族、18 个 App 的现成配置。（演示地址待补）
+
+## 技术栈
+
+主要折腾 Cloudflare（Pages / Workers / KV / D1 / R2 / Email Routing）＋ GitHub Actions 自动化，原则是：系统建好之后，没有人管它，它也能长期自己跑下去。
