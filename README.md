@@ -6,7 +6,7 @@
 
 - **[ym-blog](https://github.com/YiMing918/ym-blog)** — 个人博客系统：文章、说说、评论、后台管理，带自动探活与备份。（演示：https://blog.ymblog.cc.cd）
 - **[ym-cf-panel](https://github.com/YiMing918/ym-cf-panel)** — Cloudflare 多账号面板：名下各账号的站点、用量、到期情况一处看清。（演示地址待补）
-- **[ym-cfip](https://github.com/YiMing918/ym-cfip)** — Cloudflare 优选 IP：自动聚合、测速、按实测地区生成订阅链接。（演示地址待补）
+- **[ym-cfip](https://github.com/YiMing918/ym-cfip)** — Cloudflare 优选 IP：自动聚合、测速、按实测地区生成订阅链接。（[在线演示](https://cfip.ymblog.cc.cd)）
 - **[ym-dash](https://github.com/YiMing918/ym-dash)** — 站点总览看板：所有站点每 30 分钟自动探活，状态一屏看清。（演示：https://dash.ymblog.cc.cd）
 - **[ym-ip](https://github.com/YiMing918/ym-ip)** — IP 体检站：查 IP 的纯净度、风险和泄露情况。（演示：https://ip.ymblog.cc.cd）
 - **[ym-mail](https://github.com/YiMing918/ym-mail)** — 免费域名邮箱：收发、别名、邀请码，全建在 Cloudflare 上。（演示地址待补）
