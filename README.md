@@ -4,13 +4,13 @@
 
 ## 我的项目
 
-- **[ym-blog](https://github.com/YiMing918/ym-blog)** — 个人博客系统：文章、说说、评论、后台管理，带自动探活与备份。（演示地址待补）
+- **[ym-blog](https://github.com/YiMing918/ym-blog)** — 个人博客系统：文章、说说、评论、后台管理，带自动探活与备份。（演示：https://blog.ymblog.cc.cd）
 - **[ym-cf-panel](https://github.com/YiMing918/ym-cf-panel)** — Cloudflare 多账号面板：名下各账号的站点、用量、到期情况一处看清。（演示地址待补）
 - **[ym-cfip](https://github.com/YiMing918/ym-cfip)** — Cloudflare 优选 IP：自动聚合、测速、按实测地区生成订阅链接。（演示地址待补）
-- **[ym-dash](https://github.com/YiMing918/ym-dash)** — 站点总览看板：所有站点每 30 分钟自动探活，状态一屏看清。（演示地址待补）
-- **[ym-ip](https://github.com/YiMing918/ym-ip)** — IP 体检站：查 IP 的纯净度、风险和泄露情况。（演示地址待补）
+- **[ym-dash](https://github.com/YiMing918/ym-dash)** — 站点总览看板：所有站点每 30 分钟自动探活，状态一屏看清。（演示：https://dash.ymblog.cc.cd）
+- **[ym-ip](https://github.com/YiMing918/ym-ip)** — IP 体检站：查 IP 的纯净度、风险和泄露情况。（演示：https://ip.ymblog.cc.cd）
 - **[ym-mail](https://github.com/YiMing918/ym-mail)** — 免费域名邮箱：收发、别名、邀请码，全建在 Cloudflare 上。（演示地址待补）
-- **[ym-nav](https://github.com/YiMing918/ym-nav)** — 个人导航站：收藏分类管理，带私密分类和链接测活。（演示地址待补）
+- **[ym-nav](https://github.com/YiMing918/ym-nav)** — 个人导航站：收藏分类管理，带私密分类和链接测活。（演示：https://nav.ymblog.cc.cd）
 - **[ym-pan](https://github.com/YiMing918/ym-pan)** — 网盘解析站：多家网盘的分享链接解析出直链，凭证只存自己的保险箱。（演示地址待补）
 - **[ym-radar](https://github.com/YiMing918/ym-radar)** — 免费资源雷达：13 个栏目，每日自动采集、验活、清理过期内容。（演示地址待补）
 - **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示地址待补）
