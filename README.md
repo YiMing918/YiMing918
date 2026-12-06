@@ -15,7 +15,7 @@
 - **[ym-radar](https://github.com/YiMing918/ym-radar)** — 免费资源雷达：13 个栏目，每日自动采集、验活、清理过期内容。（演示地址待补）
 - **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示地址待补）
 - **[ym-tvbox](https://github.com/YiMing918/ym-tvbox)** — TVBox 配置管线：每日自动合并、验活、分类，产出可直接导入的配置。（演示地址待补）
-- **[via-home](https://github.com/YiMing918/via-home)** — Via 浏览器美化套装：主页主题与用户脚本多套可选，书签全部可自编。（演示：https://yiming918.github.io/via-home/)
+- **[via-home](https://github.com/YiMing918/via-home)** — Via 浏览器美化套装：主页主题与用户脚本多套可选，书签全部可自编。（演示：https://yiming918.github.io/via-home/）
 - **[proxy-app-rules](https://github.com/YiMing918/proxy-app-rules)** — 代理客户端分流规则集：覆盖 7 个家族、18 个 App 的现成配置。（演示地址待补）
 
 ## 技术栈
