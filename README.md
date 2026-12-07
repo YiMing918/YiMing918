@@ -9,11 +9,11 @@
 - **[ym-cfip](https://github.com/YiMing918/ym-cfip)** — Cloudflare 优选 IP：自动聚合、测速、按实测地区生成订阅链接。（[在线演示](https://cfip.ymblog.cc.cd)）
 - **[ym-dash](https://github.com/YiMing918/ym-dash)** — 站点总览看板：所有站点每 30 分钟自动探活，状态一屏看清。（演示：https://dash.ymblog.cc.cd）
 - **[ym-ip](https://github.com/YiMing918/ym-ip)** — IP 体检站：查 IP 的纯净度、风险和泄露情况。（演示：https://ip.ymblog.cc.cd）
-- **[ym-mail](https://github.com/YiMing918/ym-mail)** — 免费域名邮箱：收发、别名、邀请码，全建在 Cloudflare 上。（演示地址待补）
+- **[ym-mail](https://github.com/YiMing918/ym-mail)** — 免费域名邮箱：收发、别名、邀请码，全建在 Cloudflare 上。（演示：https://mail.ymblog.cc.cd）
 - **[ym-nav](https://github.com/YiMing918/ym-nav)** — 个人导航站：收藏分类管理，带私密分类和链接测活。（演示：https://nav.ymblog.cc.cd）
-- **[ym-pan](https://github.com/YiMing918/ym-pan)** — 网盘解析站：多家网盘的分享链接解析出直链，凭证只存自己的保险箱。（演示地址待补）
-- **[ym-radar](https://github.com/YiMing918/ym-radar)** — 免费资源雷达：13 个栏目，每日自动采集、验活、清理过期内容。（[在线演示](https://radar.ymblog.cc.cd)）
-- **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示地址待补）
+- **[ym-pan](https://github.com/YiMing918/ym-pan)** — 网盘解析站：多家网盘的分享链接解析出直链，凭证只存自己的保险箱。（演示：https://pan.ymblog.cc.cd）
+- **[ym-radar](https://github.com/YiMing918/ym-radar)** — 免费资源雷达：13 个栏目，每 6 小时自动采集、验活、清理过期内容。（[在线演示](https://radar.ymblog.cc.cd)）
+- **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示：https://transfer.ymblog.cc.cd）
 - **[ym-tvbox](https://github.com/YiMing918/ym-tvbox)** — TVBox 配置管线：每日自动合并、验活、分类，产出可直接导入的配置。（演示地址待补）
 - **[via-home](https://github.com/YiMing918/via-home)** — Via 浏览器美化套装：主页主题与用户脚本多套可选，书签全部可自编。（演示：https://yiming918.github.io/via-home/）
 - **[proxy-app-rules](https://github.com/YiMing918/proxy-app-rules)** — 代理客户端分流规则集：覆盖 7 个家族、18 个 App 的现成配置。（演示地址待补）
