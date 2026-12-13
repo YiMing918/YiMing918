@@ -2,6 +2,16 @@
 
 个人开发者，喜欢把日常用的小工具做成能长期自己转下去的系统：自动更新、自动探活、自动修复，不靠人天天盯着。下面这些项目全部开源，也全部跑在 Cloudflare 的免费额度里。
 
+## 直接用（打开就能用）
+
+换手机、没人帮忙时，从这里找链接：
+
+- **各站在线演示**：下面「我的项目」每一行末尾的演示链接，浏览器打开就能看（演示站只放示例数据）。
+- **TVBox / 影视仓配置**（填到软件的「配置地址」）：`https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json`
+- **FlClash 规则**（FlClash → 覆写 → 通过 URL 导入）：`https://gcore.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/FlClash_override.js`
+- **Bettbox 规则**（Bettbox 专用版，导入法见 proxy-app-rules 仓说明）：`https://gcore.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/Bettbox_override.js`
+- **Via 主页图库**（选套后把网址填进 Via → 设置 → 通用 → 主页）：https://yiming918.github.io/via-home/套装库/图库.html
+
 ## 我的项目
 
 - **[ym-blog](https://github.com/YiMing918/ym-blog)** — 个人博客系统：文章、说说、评论、后台管理，带自动探活与备份。（演示：https://blog.ymblog.cc.cd）
