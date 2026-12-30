@@ -8,8 +8,8 @@
 
 - **各站在线演示**：下面「我的项目」每一行末尾的演示链接，浏览器打开就能看（演示站只放示例数据）。
 - **TVBox / 影视仓配置**（填到软件的「配置地址」）：`https://raw.githubusercontent.com/YiMing918/ym-tvbox/main/peter_tvbox_pro.json`
-- **FlClash 规则**（FlClash → 覆写 → 通过 URL 导入）：`https://gcore.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/FlClash_override.js`
-- **Bettbox 规则**（Bettbox 专用版，导入法见 proxy-app-rules 仓说明）：`https://gcore.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/Bettbox_override.js`
+- **FlClash 规则**（FlClash → 覆写 → 通过 URL 导入）：`https://cdn.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/FlClash_override.js`
+- **Bettbox 规则**（Bettbox 专用版，导入法见 proxy-app-rules 仓说明）：`https://cdn.jsdelivr.net/gh/YiMing918/proxy-app-rules@main/mihomo/Bettbox_override.js`
 - **Via 主页图库**（选套后把网址填进 Via → 设置 → 通用 → 主页）：https://yiming918.github.io/via-home/套装库/图库.html
 
 ## 我的项目
@@ -26,7 +26,7 @@
 - **[ym-transfer](https://github.com/YiMing918/ym-transfer)** — 临时文件传输：文件传完 24 小时自动销毁，每个链接最多下载 3 次。（演示：https://transfer.ymblog.cc.cd）
 - **[ym-tvbox](https://github.com/YiMing918/ym-tvbox)** — TVBox 配置管线：每日自动合并、验活、分类，产出可直接导入的配置。
 - **[via-home](https://github.com/YiMing918/via-home)** — Via 浏览器美化套装：主页主题与用户脚本多套可选，书签全部可自编。（演示：https://yiming918.github.io/via-home/）
-- **[proxy-app-rules](https://github.com/YiMing918/proxy-app-rules)** — 代理客户端分流规则集：覆盖 10 个家族、23 个 App 的现成配置。
+- **[proxy-app-rules](https://github.com/YiMing918/proxy-app-rules)** — 代理客户端分流规则集：覆盖 11 个家族、39 个软件 的现成配置。
 
 ## 技术栈
 
